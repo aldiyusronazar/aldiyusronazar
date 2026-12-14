@@ -1,7 +1,6 @@
 # Hey there, I'm Aldi Yusronazar<img src="https://raw.githubusercontent.com/ethze/gif-rchive/5eaaf0307df6cf8ad869b9dc1b65e400fa9f735b/heart-black.gif" alt="Heart" width="30"/>
 ### Fullstack Developer · AI-Augmented Engineer
 
-
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
 
 #### Connect with me:
@@ -48,13 +47,6 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=white)
-
-
-#### How I build with AI:
-
-| 01 · Plan | 02 · Generate | 03 · Review | 04 · Ship |
-|---|---|---|---|
-| Break the problem down, write the context and the rules | Let agents draft code, tests and docs in parallel | Read every diff, run tests, check types and security | Merge small, deploy, measure, repeat |
 
 ### 🔧 Current Work
 
