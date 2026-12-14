@@ -1,4 +1,4 @@
-# Hey there, I'm Aldi Yusronazar<img src="https://raw.githubusercontent.com/ethze/gif-rchive/5eaaf0307df6cf8ad869b9dc1b65e400fa9f735b/heart-black.gif" alt="Heart" width="30"/>
+# Hey there, I'm Aldi Yusronazar
 ### Fullstack Developer · AI-Augmented Engineer
 
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
@@ -21,7 +21,6 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 </picture>
 
 ### ⚙️ Tech Stack:
-<img align="right" src="https://raw.githubusercontent.com/ethze/gif-rchive/b5d5c609726be37fd4bc9967665b61043e423928/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif" alt="Coding" width="150"/>
 
 ![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=white)
@@ -79,17 +78,5 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 - Flutter for cross-platform mobile apps
 - Multi-agent systems and evaluating AI-generated code
 
-### 🐍 Snake:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
-  <img alt="Snake eating the contribution graph" src="./assets/snake-dark.svg" width="100%">
-</picture>
-
 ### Environment:
 ![Arch Linux](https://img.shields.io/badge/Arch-Linux-000000?style=flat&logo=archlinux&logoColor=white)
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ethze/gif-rchive/b5d5c609726be37fd4bc9967665b61043e423928/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Footer" width="100%"/>
-</div>
