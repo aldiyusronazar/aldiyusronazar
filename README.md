@@ -1,5 +1,6 @@
+<img alt="Aldi Yusronazar · Fullstack Developer · AI-Augmented Engineer" src="./assets/banner.svg" width="100%"/>
+
 # Hey there, I'm Aldi Yusronazar<img src="https://raw.githubusercontent.com/ethze/gif-rchive/5eaaf0307df6cf8ad869b9dc1b65e400fa9f735b/heart-black.gif" alt="Heart" width="30"/>
-### Fullstack Developer · AI-Augmented Engineer
 
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
 
@@ -7,6 +8,12 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/aldiyusronazhar/) [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/ethze) [![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:aldiyusronazhar@gmail.com)
 
 ### 📈 Contributions:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img alt="Contribution stats and top languages" src="./assets/stats-dark.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-dark.svg">
@@ -72,6 +79,14 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 - Go for fast, simple backend services
 - Flutter for cross-platform mobile apps
 - Multi-agent systems and evaluating AI-generated code
+
+### 🐍 Snake:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
+  <img alt="Snake eating the contribution graph" src="./assets/snake-dark.svg" width="100%">
+</picture>
 
 ### Environment:
 ![Arch Linux](https://img.shields.io/badge/Arch-Linux-000000?style=flat&logo=archlinux&logoColor=white)
