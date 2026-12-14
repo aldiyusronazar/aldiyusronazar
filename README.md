@@ -4,7 +4,11 @@
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
 
 #### <img src="./assets/icons/connect.svg" width="20" height="20" align="top"/> Connect with me:
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/aldiyusronazhar/) [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/ethze) [![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:aldiyusronazhar@gmail.com)
+<p>
+<a href="https://www.linkedin.com/in/aldiyusronazhar/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-linkedin-light.svg"><img alt="LinkedIn" src="./assets/connect-linkedin-dark.svg" width="32.8%"></picture></a>
+<a href="https://instagram.com/ethze"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-instagram-light.svg"><img alt="Instagram" src="./assets/connect-instagram-dark.svg" width="32.8%"></picture></a>
+<a href="mailto:aldiyusronazhar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-email-light.svg"><img alt="Email" src="./assets/connect-email-dark.svg" width="32.8%"></picture></a>
+</p>
 
 ### <img src="./assets/icons/activity.svg" width="20" height="20" align="top"/> Contributions:
 
