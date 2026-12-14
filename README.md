@@ -49,12 +49,6 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=white)
 
-- **Vibe coding**: go from idea to working feature by describing intent, iterating fast with an agent and keeping a human eye on every diff
-- **Agentic workflows**: plan, split and run tasks with coding agents and subagents in parallel, from the terminal to the IDE
-- **Context engineering**: project rules, `CLAUDE.md` / `AGENTS.md`, memory and well-scoped prompts so agents follow the codebase's conventions
-- **MCP & tool integration**: connect agents to databases, APIs, browsers and internal tools through Model Context Protocol servers
-- **AI-assisted quality**: code review, test generation, refactors and security checks with AI, always verified before merging
-- **Automation**: AI in CI/CD and n8n workflows to remove repetitive work from the dev cycle
 
 #### How I build with AI:
 
