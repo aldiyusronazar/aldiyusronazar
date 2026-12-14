@@ -1,7 +1,6 @@
 # Hey there, I'm Aldi Yusronazar<img src="https://raw.githubusercontent.com/ethze/gif-rchive/5eaaf0307df6cf8ad869b9dc1b65e400fa9f735b/heart-black.gif" alt="Heart" width="30"/>
 ### Fullstack Developer · AI-Augmented Engineer · Founder of Ethze
 
-<a href="https://github.com/aldiyusronazar"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=FFFFFF&vCenter=true&width=560&lines=Building+robust+and+scalable+applications;Vibe+coding+with+Claude%2C+Codex+%26+OpenCode;Shipping+faster+with+AI+agents+%2B+solid+review;Ethze+%C2%B7+Elevate+The+Haze" alt="Typing intro"/></a>
 
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
 
@@ -11,6 +10,12 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ### ⚙️ Tech Stack:
 <img align="right" src="https://raw.githubusercontent.com/ethze/gif-rchive/b5d5c609726be37fd4bc9967665b61043e423928/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif" alt="Coding" width="150"/>
 
+![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-000000?style=flat-square&logo=dart&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white)
+![WGPU](https://img.shields.io/badge/WGPU-000000?style=flat-square&logo=wgpu&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-000000?style=flat-square&logo=zod&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
@@ -59,13 +64,19 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 
 ### 🔧 Current Work
 
+-   Building production apps with **Go** on the backend and **Flutter** on mobile.
 -   Building a **microservice multi-provider adapter**, focusing on
     scalability, reliability, and clean abstraction across providers.
+
+### 🧪 Personal Projects
+
+-   **Hyzra**: a node-based visual programming, live VJ and real-time AR environment. Pure **Rust** on **WGPU** and egui, with built-in AI vision (pose, face and hand tracking, body segmentation) through ONNX Runtime and zero Python dependencies. It started as a C++20 / Dear ImGui / OpenGL prototype.
+-   **Rezoframe**: a generative motion and optical VFX studio for contour, dot and motion effects, running in the browser, with a Rust / WGSL engine in progress.
 -   **[Elevaze](https://github.com/ethze/elevaze)**: an open-source, all-caps extended display typeface by Ethze, built by rules from code (9 weights + italics, variable, Latin · Cyrillic · Greek). [Specimen →](https://ethze.github.io/elevaze/)
 
 ### I'm currently learning:
-- Microservices architecture with Fastify
-- Real-time features with WebSockets
+- Go for fast, simple backend services
+- Flutter for cross-platform mobile apps
 - Multi-agent systems and evaluating AI-generated code
 
 ### Environment:
