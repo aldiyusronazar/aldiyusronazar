@@ -61,7 +61,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white#gh-dark-mode-only)![Hugging Face](https://img.shields.io/badge/Hugging%20Face-eaeef2?style=flat-square&logo=huggingface&logoColor=1f2328#gh-light-mode-only)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=white#gh-dark-mode-only)![n8n](https://img.shields.io/badge/n8n-eaeef2?style=flat-square&logo=n8n&logoColor=1f2328#gh-light-mode-only)
 
-### <img src="./assets/icons/folder.svg" width="20" height="20" align="top"/> Projects:
+### <img src="./assets/icons/folder.svg" width="20" height="20" align="top"/> Current Projects:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
