@@ -16,7 +16,7 @@
 
   <g transform="translate(260.6666666666667,0)">
     <text x="130.33333333333334" y="30" class="lbl" text-anchor="middle">CURRENT STREAK</text>
-    <text x="130.33333333333334" y="82" class="num" text-anchor="middle" fill="#d11a1a">3 DAYS</text>
+    <text x="130.33333333333334" y="82" class="num" text-anchor="middle" fill="#ff0000">3 DAYS</text>
     <text x="130.33333333333334" y="106" class="sub" text-anchor="middle">Dec 12, 2026 – Dec 14, 2026</text>
   </g>
 
