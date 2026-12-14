@@ -1,11 +1,3 @@
-# Hey there, I'm Aldi Yusronazar
-### Fullstack Developer · AI-Augmented Engineer
-
-Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
-
-#### <img src="./assets/icons/connect.svg" width="20" height="20" align="top"/> Connect with me:
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/aldiyusronazhar/) [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/ethze) [![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=aldiyusronazhar@gmail.com)
-
 ### <img src="./assets/icons/activity.svg" width="20" height="20" align="top"/> Contributions:
 
 <picture>
@@ -19,6 +11,14 @@ Currently diving deep into modern backend architecture with a focus on type-safe
   <source media="(prefers-color-scheme: light)" srcset="./assets/heatmap-light.svg">
   <img alt="Contribution heatmap" src="./assets/heatmap-dark.svg" width="100%">
 </picture>
+
+# Hey there, I'm Aldi Yusronazar
+### Fullstack Developer · AI-Augmented Engineer
+
+Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
+
+#### <img src="./assets/icons/connect.svg" width="20" height="20" align="top"/> Connect with me:
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/aldiyusronazhar/) [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/ethze) [![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=aldiyusronazhar@gmail.com)
 
 ### <img src="./assets/icons/stack.svg" width="20" height="20" align="top"/> Tech Stack:
 
