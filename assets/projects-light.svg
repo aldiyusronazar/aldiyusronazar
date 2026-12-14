@@ -3,7 +3,7 @@
 <rect x=".5" y=".5" width="781" height="381" rx="6" fill="#ffffff" stroke="#d0d7de"/>
 <path d="M.5 6.5a6 6 0 0 1 6-6h769a6 6 0 0 1 6 6V38H.5z" fill="#f6f8fa"/>
 <line x1="0" y1="38" x2="782" y2="38" stroke="#d0d7de"/>
-<circle cx="22" cy="19" r="4.5" fill="#d11a1a" opacity="1"/>
+<circle cx="22" cy="19" r="4.5" fill="#ff0000" opacity="1"/>
 <circle cx="38" cy="19" r="4.5" fill="#6e7781" opacity="0.5"/>
 <circle cx="54" cy="19" r="4.5" fill="#6e7781" opacity="0.5"/>
 <text x="391.0" y="23" class="h" text-anchor="middle">EXPLORER · PROJECTS</text>
@@ -18,9 +18,9 @@
 <line x1="52" y1="279.0" x2="62" y2="279.0" stroke="#d0d7de"/>
 <line x1="52" y1="313.0" x2="62" y2="313.0" stroke="#d0d7de"/>
 <line x1="52" y1="347.0" x2="62" y2="347.0" stroke="#d0d7de"/>
-<path d="M22 70.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5v1.5H25.2L22 80.0z" fill="#d11a1a" opacity=".55"/><path d="M25 74.0h13.5l-2.6 7H22z" fill="#d11a1a"/>
+<path d="M22 70.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5v1.5H25.2L22 80.0z" fill="#ff0000" opacity=".55"/><path d="M25 74.0h13.5l-2.6 7H22z" fill="#ff0000"/>
 <text x="46" y="79.5" class="n">~/aldiyusronazar</text>
-<path d="M44 104.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5v1.5H47.2L44 114.0z" fill="#d11a1a" opacity=".55"/><path d="M47 108.0h13.5l-2.6 7H44z" fill="#d11a1a"/>
+<path d="M44 104.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5v1.5H47.2L44 114.0z" fill="#ff0000" opacity=".55"/><path d="M47 108.0h13.5l-2.6 7H44z" fill="#ff0000"/>
 <text x="68" y="113.5" class="n">work/</text>
 <text x="290" y="113.5" class="d">What I&#x27;m building right now</text>
 <path d="M66 138.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5V147.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 66 147.5z" fill="none" stroke="#6e7781" stroke-width="1.4"/>
@@ -38,14 +38,14 @@
 <text x="290" y="215.5" class="d">Microservice with one clean API across providers</text>
 <rect x="654.3" y="201.0" width="105.7" height="20" rx="10" fill="#eff2f5" stroke="#59636e" stroke-opacity=".6"/>
 <text x="707.1" y="214.8" class="c" fill="#59636e" text-anchor="middle">Microservices</text>
-<path d="M44 240.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5v1.5H47.2L44 250.0z" fill="#d11a1a" opacity=".55"/><path d="M47 244.0h13.5l-2.6 7H44z" fill="#d11a1a"/>
+<path d="M44 240.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5v1.5H47.2L44 250.0z" fill="#ff0000" opacity=".55"/><path d="M47 244.0h13.5l-2.6 7H44z" fill="#ff0000"/>
 <text x="68" y="249.5" class="n">personal/</text>
 <text x="290" y="249.5" class="d">Side projects and experiments</text>
-<path d="M66 274.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5V283.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 66 283.5z" fill="none" stroke="#d11a1a" stroke-width="1.4"/>
+<path d="M66 274.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5V283.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 66 283.5z" fill="none" stroke="#ff0000" stroke-width="1.4"/>
 <text x="90" y="283.5" class="n">hyzra/</text>
 <text x="290" y="283.5" class="d">Node-based visual programming, live VJ and real-time AR</text>
-<rect x="716.4" y="269.0" width="43.6" height="20" rx="10" fill="#eff2f5" stroke="#d11a1a" stroke-opacity=".6"/>
-<text x="738.2" y="282.8" class="c" fill="#d11a1a" text-anchor="middle">Rust</text>
+<rect x="716.4" y="269.0" width="43.6" height="20" rx="10" fill="#eff2f5" stroke="#ff0000" stroke-opacity=".6"/>
+<text x="738.2" y="282.8" class="c" fill="#ff0000" text-anchor="middle">Rust</text>
 <path d="M66 308.5a1.5 1.5 0 0 1 1.5-1.5h4l1.6 2h7.4a1.5 1.5 0 0 1 1.5 1.5V317.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 66 317.5z" fill="none" stroke="#6e7781" stroke-width="1.4"/>
 <text x="90" y="317.5" class="n">rezoframe/</text>
 <text x="290" y="317.5" class="d">Generative motion and optical VFX studio</text>

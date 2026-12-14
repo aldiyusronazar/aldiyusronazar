@@ -17,8 +17,8 @@ rows = [  # depth, kind, name, desc, chip, accent
 ]
 H = TOP + len(rows) * ROW + 18
 THEMES = {
-    "dark": dict(bg="#0d1117", head="#161b22", line="#30363d", guide="#30363d", ink="#e6edf3", mute="#8b949e", red="#ff3b3b", folder="#8b949e", chip="#21262d"),
-    "light": dict(bg="#ffffff", head="#f6f8fa", line="#d0d7de", guide="#d0d7de", ink="#1f2328", mute="#59636e", red="#d11a1a", folder="#6e7781", chip="#eff2f5"),
+    "dark": dict(bg="#0d1117", head="#161b22", line="#30363d", guide="#30363d", ink="#e6edf3", mute="#8b949e", red="#ff0000", folder="#8b949e", chip="#21262d"),
+    "light": dict(bg="#ffffff", head="#f6f8fa", line="#d0d7de", guide="#d0d7de", ink="#1f2328", mute="#59636e", red="#ff0000", folder="#6e7781", chip="#eff2f5"),
 }
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 SANS = '-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif'

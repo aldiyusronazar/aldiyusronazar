@@ -64,8 +64,8 @@ const fmt = d => { const x = new Date(d + "T00:00:00Z"); return `${MON[x.getUTCM
 const range = s => (s.n ? (s.start === s.end ? fmt(s.start) : `${fmt(s.start)} – ${fmt(s.end)}`) : "No streak yet");
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const THEMES = {
-  dark: { bg: "#0d1117", line: "#21262d", text: "#8b949e", ink: "#e6edf3", red: "#ff3b3b", track: "#161b22", shades: ["#c9d1d9", "#8b949e", "#57606a", "#ff3b3b", "#b81c1c", "#6e1111"] },
-  light: { bg: "#ffffff", line: "#d0d7de", text: "#57606a", ink: "#1f2328", red: "#d11a1a", track: "#eaeef2", shades: ["#afb8c1", "#6e7781", "#424a53", "#e62e2e", "#a31414", "#5c0b0b"] },
+  dark: { bg: "#0d1117", line: "#21262d", text: "#8b949e", ink: "#e6edf3", red: "#ff0000", track: "#161b22", shades: ["#c9d1d9", "#8b949e", "#57606a", "#ff0000", "#b81c1c", "#6e1111"] },
+  light: { bg: "#ffffff", line: "#d0d7de", text: "#57606a", ink: "#1f2328", red: "#ff0000", track: "#eaeef2", shades: ["#afb8c1", "#6e7781", "#424a53", "#e62e2e", "#a31414", "#5c0b0b"] },
 };
 const W = 782, H = 250, COL = W / 3;
 function render(t) {

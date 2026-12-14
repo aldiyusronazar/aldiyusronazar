@@ -18,7 +18,7 @@ if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json))
 const cal = json.data.user.contributionsCollection.contributionCalendar;
 
 const THEMES = {
-  dark: { text: "#8b949e", strong: "#e6edf3", levels: ["#161b22", "#4a0d0d", "#8f1414", "#d11a1a", "#ff3b3b"] },
+  dark: { text: "#8b949e", strong: "#e6edf3", levels: ["#161b22", "#4a0d0d", "#8f1414", "#d11a1a", "#ff0000"] },
   light: { text: "#57606a", strong: "#1f2328", levels: ["#ebedf0", "#ffc9c9", "#ff8a8a", "#e62e2e", "#a30d0d"] },
 };
 const LEVEL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
