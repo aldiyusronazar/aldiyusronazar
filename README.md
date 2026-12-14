@@ -71,7 +71,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ### 🧪 Personal Projects
 
 -   **Hyzra**: a node-based visual programming, live VJ and real-time AR environment. Pure **Rust** on **WGPU** and egui, with built-in AI vision (pose, face and hand tracking, body segmentation) through ONNX Runtime and zero Python dependencies. It started as a C++20 / Dear ImGui / OpenGL prototype.
--   **Rezoframe**: a generative motion and optical VFX studio for contour, dot and motion effects, running in the browser, with a Rust / WGSL engine in progress.
+-   **Rezoframe**: a generative motion and optical VFX studio for contour, dot and motion effects, built in **JavaScript** with React and Vite, with MediaPipe vision running right in the browser.
 -   **[Elevaze](https://github.com/ethze/elevaze)**: an open-source, all-caps extended display typeface by Ethze, built by rules from code (9 weights + italics, variable, Latin · Cyrillic · Greek). [Specimen →](https://ethze.github.io/elevaze/)
 
 ### I'm currently learning:
