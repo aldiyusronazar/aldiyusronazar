@@ -36,7 +36,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 
 ### 🤖 AI-Augmented Development:
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-000000?style=flat-square&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-000000?style=flat-square&logo=claude&logoColor=D97757)
 ![Claude](https://img.shields.io/badge/Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
 ![Codex](https://custom-icon-badges.demolab.com/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-000000?style=flat-square&logo=google&logoColor=white)
