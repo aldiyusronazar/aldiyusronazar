@@ -7,7 +7,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 <p>
 <a href="https://www.linkedin.com/in/aldiyusronazhar/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-linkedin-light.svg"><img alt="LinkedIn" src="./assets/connect-linkedin-dark.svg" width="32.8%"></picture></a>
 <a href="https://instagram.com/ethze"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-instagram-light.svg"><img alt="Instagram" src="./assets/connect-instagram-dark.svg" width="32.8%"></picture></a>
-<a href="mailto:aldiyusronazhar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-email-light.svg"><img alt="Email" src="./assets/connect-email-dark.svg" width="32.8%"></picture></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aldiyusronazhar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/connect-email-light.svg"><img alt="Email" src="./assets/connect-email-dark.svg" width="32.8%"></picture></a>
 </p>
 
 ### <img src="./assets/icons/activity.svg" width="20" height="20" align="top"/> Contributions:
