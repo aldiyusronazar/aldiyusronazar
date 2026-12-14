@@ -3,10 +3,10 @@
 
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
 
-#### Connect with me:
+#### <img src="./assets/icons/connect.svg" width="20" height="20" align="top"/> Connect with me:
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/aldiyusronazhar/) [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/ethze) [![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:aldiyusronazhar@gmail.com)
 
-### 📈 Contributions:
+### <img src="./assets/icons/activity.svg" width="20" height="20" align="top"/> Contributions:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
@@ -20,7 +20,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
   <img alt="Contribution heatmap" src="./assets/heatmap-dark.svg" width="100%">
 </picture>
 
-### ⚙️ Tech Stack:
+### <img src="./assets/icons/stack.svg" width="20" height="20" align="top"/> Tech Stack:
 
 ![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=white)
@@ -46,7 +46,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ![Vim](https://img.shields.io/badge/Vim-000000?style=flat-square&logo=vim&logoColor=white)
 ![Zed](https://img.shields.io/badge/Zed-000000?style=flat-square&logo=zedindustries&logoColor=white)
 
-### 🤖 AI-Augmented Development:
+### <img src="./assets/icons/spark.svg" width="20" height="20" align="top"/> AI-Augmented Development:
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-000000?style=flat-square&logo=claude&logoColor=D97757)
 ![Claude](https://img.shields.io/badge/Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
@@ -61,7 +61,7 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=white)
 
-### 🗂️ Projects:
+### <img src="./assets/icons/folder.svg" width="20" height="20" align="top"/> Projects:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
@@ -71,10 +71,10 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 
 **Elevaze** is open source: [repo](https://github.com/ethze/elevaze) · [specimen](https://ethze.github.io/elevaze/)
 
-### I'm currently learning:
+### <img src="./assets/icons/book.svg" width="20" height="20" align="top"/> I'm currently learning:
 - Go for fast, simple backend services
 - Flutter for cross-platform mobile apps
 - Multi-agent systems and evaluating AI-generated code
 
-### Environment:
+### <img src="./assets/icons/terminal.svg" width="20" height="20" align="top"/> Environment:
 ![Arch Linux](https://img.shields.io/badge/Arch-Linux-000000?style=flat&logo=archlinux&logoColor=white)
