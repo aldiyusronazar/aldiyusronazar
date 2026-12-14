@@ -1,6 +1,5 @@
-<img alt="Aldi Yusronazar · Fullstack Developer · AI-Augmented Engineer" src="./assets/banner.svg" width="100%"/>
-
 # Hey there, I'm Aldi Yusronazar<img src="https://raw.githubusercontent.com/ethze/gif-rchive/5eaaf0307df6cf8ad869b9dc1b65e400fa9f735b/heart-black.gif" alt="Heart" width="30"/>
+### Fullstack Developer · AI-Augmented Engineer
 
 Currently diving deep into modern backend architecture with a focus on type-safety and performance. I love creating clean, maintainable code and smooth user experiences, and I build with AI agents as part of my daily workflow: they write and explore, I steer, review and ship.
 
