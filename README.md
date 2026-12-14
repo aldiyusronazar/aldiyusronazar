@@ -6,6 +6,14 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 #### Connect with me:
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/aldiyusronazhar/) [![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/ethze) [![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:aldiyusronazhar@gmail.com)
 
+### 📈 Contributions:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/heatmap-light.svg">
+  <img alt="Contribution heatmap" src="./assets/heatmap-dark.svg" width="100%">
+</picture>
+
 ### ⚙️ Tech Stack:
 <img align="right" src="https://raw.githubusercontent.com/ethze/gif-rchive/b5d5c609726be37fd4bc9967665b61043e423928/240815616-7b282ec6-fcc3-4600-90a7-2c3140549f58.gif" alt="Coding" width="150"/>
 
