@@ -61,17 +61,15 @@ Currently diving deep into modern backend architecture with a focus on type-safe
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=white)
 
-### 🔧 Current Work
+### 🗂️ Projects:
 
--   Building production apps with **Go** on the backend and **Flutter** on mobile.
--   Building a **microservice multi-provider adapter**, focusing on
-    scalability, reliability, and clean abstraction across providers.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+  <img alt="Projects: work (Go backend, Flutter app, multi-provider adapter) and personal (Hyzra, Rezoframe, Elevaze)" src="./assets/projects-dark.svg" width="100%">
+</picture>
 
-### 🧪 Personal Projects
-
--   **Hyzra**: a node-based visual programming, live VJ and real-time AR environment. Pure **Rust** on **WGPU** and egui, with built-in AI vision (pose, face and hand tracking, body segmentation) through ONNX Runtime and zero Python dependencies. It started as a C++20 / Dear ImGui / OpenGL prototype.
--   **Rezoframe**: a generative motion and optical VFX studio for contour, dot and motion effects, built in **JavaScript** with React and Vite, with MediaPipe vision running right in the browser.
--   **[Elevaze](https://github.com/ethze/elevaze)**: an open-source, all-caps extended display typeface by Ethze, built by rules from code (9 weights + italics, variable, Latin · Cyrillic · Greek). [Specimen →](https://ethze.github.io/elevaze/)
+**Elevaze** is open source: [repo](https://github.com/ethze/elevaze) · [specimen](https://ethze.github.io/elevaze/)
 
 ### I'm currently learning:
 - Go for fast, simple backend services
